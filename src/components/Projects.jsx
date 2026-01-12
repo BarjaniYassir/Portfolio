@@ -41,12 +41,16 @@ function Projects() {
       <Title>Projects</Title>
       <ProjectGrid>
         <Card>
-          <ProjectTitle>Projet 1</ProjectTitle>
-          <ProjectDesc>Description du projet 1.</ProjectDesc>
+          <ProjectTitle>Projet Vélos Libre Service</ProjectTitle>
+          <ProjectDesc>Ce projet est une simulation d'un système de location de vélos en libre service, similaire aux systèmes V'Lille ou Vélib. Développé dans le cadre de l'UE Conception Orientée Objet (L3 Informatique, Université de Lille, 2024-2025).
+            lien du projet : <a href="https://github.com/BarjaniYassir/Projet_Velo">GitHub</a>
+          </ProjectDesc>
         </Card>
         <Card>
-          <ProjectTitle>Projet 2</ProjectTitle>
-          <ProjectDesc>Description du projet 2.</ProjectDesc>
+          <ProjectTitle>Portfolio</ProjectTitle>
+          <ProjectDesc>Mon portfolio interactif en React.js présente mes projets et compétences. Il inclut une galerie dynamique, un formulaire de contact fonctionnel, une section admin pour gérer les projets, et un design responsive avec animations modernes pour une expérience fluide.
+            lien du projet : <a href=" https://github.com/BarjaniYassir/Portfolio">GitHub</a>
+          </ProjectDesc>
         </Card>
       </ProjectGrid>
     </ProjectsSection>
